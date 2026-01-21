@@ -1,0 +1,9 @@
+package com.wipro.erms.util;
+
+public class DuplicateEmployeeException extends Exception {
+
+    @Override
+    public String toString() {
+        return "Employee ID already exists.";
+    }
+}
